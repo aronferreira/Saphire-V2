@@ -1,0 +1,1423 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    background-color: #EEEEEE;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+}
+
+* {
+    font-family: Roboto;
+}
+
+header {
+    margin-top: 25px;
+}
+
+.navegacao {
+    display: flex;
+    justify-content: space-between;
+    margin: 0 210px 0 180px;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-self: center;
+    cursor: pointer;
+}
+
+.logo img {
+    width: 60%;
+}
+
+.navegacao ul {
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+ul li {
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+}
+
+.conteudo {
+    display: grid;
+    margin: 20px auto;
+    gap: 80px 20px;
+    grid-template-columns: 1fr 1fr;
+    width: 70%;
+    height: fit-content;
+}
+
+.conteudo article {
+    align-content: center;
+    margin: auto;
+}
+
+.conteudo img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 40px;
+}
+
+.conteudo article {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    gap: 20px;
+    padding: 0px;
+    margin: 0px;
+}
+
+article button {
+    border-radius: 40px;
+    width: 150px;
+    height: 35px;
+    border: none;
+    background-color: #0E333D;
+    color: white;
+    cursor: pointer;
+}
+
+#botao {
+    width: 80%;
+    background-image: linear-gradient(to right, #FFFFFF, #6F7E83);
+    border-radius: 40px;
+}
+
+.conteudo article p, h1 {
+    padding: 0px;
+    margin: 0px;
+
+}
+
+.conteudo h1 {
+    font-weight: 500;
+    font-size: 35px;
+}
+
+.textoGradiente {
+    background-image: linear-gradient(to bottom, #0E333D, #195E70);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.conteudo p {
+    font-weight: 400;
+    width: 80%;
+}
+
+#casa2 {
+    height: 350px;
+    object-fit: cover;
+    object-position: bottom;
+    border-radius: 40px;
+}
+
+.artigos {
+    width: 70%;
+    margin: 80px auto;
+}
+
+#artigosConteudo {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px 10px;
+    margin: 0;
+    padding: 0;
+}
+
+#artigosConteudo img {
+    width: 100%;
+    border-radius: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+#artigosConteudo p {
+    font-weight: 300;
+}
+
+h2 {
+    font-size: 25px;
+}
+
+#tituloArtigos {
+    font-size: 35px;
+}
+
+.inscreverContainer {
+    display: flex;
+    padding: 0;
+    flex-direction: column;
+    border-radius: 40px;
+    gap: 20px;
+    justify-content: center;
+    background-image: linear-gradient(to bottom, #0E333D, #195E70);
+    width: 70%;
+    height: 330px;
+    text-align: center;
+    margin: auto;
+}
+
+.inscreverContainer h3 {
+    font-weight: 700;
+    font-size: 35px;
+}
+
+.inscreverContainer p {
+    font-weight: 300;
+}
+
+.inscreverContainer p, h3{
+    margin: 0;
+    color: white;
+    padding: 0;
+    width: 50%;
+    align-self: center;
+}
+
+.inscreverContainer button {
+    width: 20%;
+    height: 40px;
+    border: none;
+    font-weight: 500;
+    border-radius: 40px;
+    align-self: center;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #18596B;
+    margin-top: 80px;
+    padding: 40px 0px 20px;
+    height: 100%;
+    width: 100%;
+}
+
+.footerGeral {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 70%;
+    margin: 35px auto 20px;
+    border-bottom: 1px white solid;
+}
+
+.footerGeral img {
+    width: 100%;
+}
+
+.footerNavegacao nav{
+    margin: 0;
+    padding: 0;
+}
+
+.footerLista {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+}
+
+.footerLista ul {
+    display: flex;
+    color: white;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 12px;
+    margin: 15px 0;
+    padding: 0;
+}
+
+.footerLista li:first-child {
+    font-weight: 800;
+}
+
+.footerLista li {
+    font-weight: 300;
+}
+
+li {
+    list-style: none;  
+}
+
+.brandingFooter {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+}
+
+.brandingFooter p {
+    color: white;
+    font-weight: 300;
+    text-align: justify;
+    letter-spacing: 0px;
+    font-size: 15px;
+}
+
+.direitosReservados {
+    width: 70%;
+    margin: auto;
+    text-align: center;
+    font-weight: 600;
+    color: white;
+    padding: 0;
+}
+
+.direitosReservados p {
+    margin: 0;
+}
+
+/* @media (min-width: 1400px) {
+    #casa2 {
+        height: 400px;
+        object-position: bottom;
+    }
+} */
+
+@media (min-width: 1300px) {
+    header {
+        margin: 30px 0;
+        display: flex;
+        justify-content: center;
+    }
+
+    .navegacao {
+        margin: 0;
+        width: 75%;
+    }
+
+    .conteudo {
+        width: 75%;
+    }
+
+    .conteudo img {
+        height: 700px;
+    }
+
+    .navegacao ul {
+        font-size: 1.2rem;
+    }
+
+    .logo img {
+        width: 75%;
+    }
+
+    .conteudo h1 {
+        font-size: 3.2rem;
+    }
+
+    .conteudo p {
+        font-size: 1.3rem;
+    }
+
+    #casa2 {
+        height: 500px;
+    }
+
+    article button {
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    #tituloArtigos {
+        font-size: 3.2rem;
+    }
+
+    .artigos {
+        width: 75%;
+        margin: 80px auto;
+    }
+
+    #artigosConteudo {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 40px 20px;
+        margin: 40px 0px 0px;
+        padding: 0;
+    }
+
+    #artigosConteudo p {
+        font-weight: 300;
+        font-size: 1.4rem;
+    }
+    
+    #artigosConteudo article {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    #artigosConteudo p, h2 {
+        margin: 0px
+    }
+
+    h2 {
+        font-size: 2.2rem;
+    }
+
+    .inscreverContainer {
+        width: 75%;
+        gap: 25px;
+    }
+
+    .inscreverContainer h3 {
+        font-size: 2.6rem;
+    }
+
+    .inscreverContainer p {
+        font-size: 1.3rem;
+        font-weight: 300;
+    }
+
+    .inscreverContainer button {
+        height: 50px;
+    }
+
+    .footerGeral {
+        width: 75%;
+        margin: 35px auto 20px;
+    }
+
+    .footerNavegacao {
+        display: flex;
+        justify-content: right;
+    }
+
+    .footerLista {
+        display: grid;
+        grid-template-columns: min-content min-content min-content min-content;
+        gap: 50px;
+    }
+
+    .footerLista ul {
+        font-size: 1rem;
+    }
+
+    .brandingFooter p {
+        font-size: 1.2rem;
+        text-align: justify;
+    }
+
+    .direitosReservados {
+        width: 75%;
+    }
+
+    .direitosReservados p {
+        font-size: 1.1rem;
+    }
+}
+
+@media (min-width: 1800px) {
+    .conteudo {
+        width: 70%;
+    }
+
+    .conteudo img {
+        height: 900px;
+    }
+
+    .navegacao {
+        width: 70%;
+    }
+
+    #casa2 {
+        height: 650px;
+    }
+
+    .artigos {
+        width: 70%;
+    }
+
+    .inscreverContainer {
+        width: 70%;
+        gap: 30px;
+    }
+
+    .footerGeral {
+        width: 70%;
+    }
+
+    .direitosReservados {
+        width: 70%;
+    }
+
+    .navegacao ul {
+        font-size: 1.8rem;
+    }
+
+    .logo img {
+        width: 85%;
+    }
+
+    .conteudo h1 {
+        font-size: 4rem;
+    }
+
+    .conteudo p {
+        font-size: 1.6rem;
+    }
+
+    article button {
+        height: 50px;
+        font-size: 1.2rem;
+    }
+
+    #tituloArtigos {
+        font-size: 3.6rem;
+    }
+
+    #artigosConteudo {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        gap: 40px 20px;
+        margin: 40px 0px 0px;
+        padding: 0;
+    }
+
+    #artigosConteudo p {
+        font-weight: 300;
+        font-size: 1.5rem;
+    }
+    
+    #artigosConteudo article {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    #artigosConteudo p, h2 {
+        margin: 0px
+    }
+
+    h2 {
+        font-size: 2.8rem;
+    }
+
+    .inscreverContainer {
+        height: 400px;
+    }
+
+    .inscreverContainer h3 {
+        font-size: 3rem;
+    }
+
+    .inscreverContainer p {
+        font-size: 1.5rem;
+        font-weight: 300;
+    }
+
+    .inscreverContainer button {
+        height: 60px;
+        font-size: 1.3rem;
+    }
+
+    .footerLista {
+        display: grid;
+        grid-template-columns: min-content min-content min-content min-content;
+        gap: 65px;
+    }
+
+    .footerLista ul {
+        font-size: 1.2rem;
+    }
+
+    .brandingFooter p {
+        font-size: 1.4rem;
+        text-align: justify;
+    }
+
+    .direitosReservados p {
+        font-size: 1.4rem;
+    }
+
+    footer {
+        margin-top: 80px;
+        padding: 60px 0px 20px;
+        height: 100%;
+        width: 100%;
+    }
+}
+
+@media (min-width: 2400px) {
+    header {
+        margin: 50px 0;
+    }
+
+    .conteudo {
+        width: 65%;
+        gap: 80px 45px;
+    }
+
+    .conteudo img {
+        height: 1200px;
+    }
+
+    .navegacao {
+        width: 65%;
+    }
+
+    #casa2 {
+        height: 700px;
+    }
+
+    .artigos {
+        width: 65%;
+    }
+
+    .inscreverContainer {
+        width: 65%;
+        gap: 35px;
+    }
+
+    .footerGeral {
+        width: 65%;
+    }
+
+    .direitosReservados {
+        width: 65%;
+    }
+
+    .navegacao ul {
+        font-size: 2.2rem;
+    }
+
+    .logo img {
+        width: 100%;
+    }
+
+    .conteudo h1 {
+        font-size: 5rem;
+    }
+
+    .conteudo p {
+        font-size: 1.9rem;
+    }
+
+    article button {
+        height: 65px;
+        width: 200px;
+        font-size: 1.6rem;
+    }
+
+    #tituloArtigos {
+        font-size: 4.5rem;
+    }
+
+    #artigosConteudo {
+        gap: 50px 30px;
+        grid-template-columns: 1.25fr 2fr;
+    }
+
+    #artigosConteudo p {
+        font-weight: 300;
+        font-size: 1.9rem;
+    }
+
+    h2 {
+        font-size: 3.5rem;
+    }
+
+    .inscreverContainer {
+        height: 500px;
+    }
+
+    .inscreverContainer h3 {
+        font-size: 4rem;
+    }
+
+    .inscreverContainer p {
+        font-size: 1.9rem;
+        font-weight: 300;
+    }
+
+    .inscreverContainer button {
+        height: 70px;
+        font-size: 1.5rem;
+    }
+
+    .footerLista {
+        display: grid;
+        grid-template-columns: min-content min-content min-content min-content;
+        gap: 65px;
+    }
+
+    .footerLista ul {
+        font-size: 1.7rem;
+    }
+
+    .brandingFooter p {
+        font-size: 1.9rem;
+        text-align: justify;
+    }
+
+    .direitosReservados p {
+        font-size: 1.7rem;
+    }
+
+    footer {
+        margin-top: 80px;
+        padding: 80px 0px 20px;
+    }    
+}
+
+@media (min-width: 700px) and (max-width: 1200px) {
+    header {
+        margin: 40px 0;
+        display: flex;
+        justify-content: center;
+    }
+    
+    .navegacao {
+        margin: 0;
+        width: 80%;
+    }
+
+    .conteudo {
+        width: 80%;
+    }
+
+    .conteudo img {
+        height: 500px;
+    }
+
+    .navegacao {
+        width: 80%;
+    }
+
+    #casa2 {
+        height: 350px;
+    }
+
+    .artigos {
+        width: 80%;
+    }
+
+    .inscreverContainer {
+        width: 80%;
+        gap: 30px;
+    }
+
+    .footerGeral {
+        width: 80%;
+    }
+
+    .direitosReservados {
+        width: 80%;
+    }
+
+    .navegacao ul {
+        font-size: 1.2rem;
+    }
+
+    .logo img {
+        width: 70%;
+    }
+
+    .conteudo h1 {
+        font-size: 2.2rem;
+    }
+
+    .conteudo p {
+        font-size: 1rem;
+    }
+
+    article button {
+        height: 40px;
+        font-size: 0.9rem;
+    }
+
+    #tituloArtigos {
+        font-size: 2.2rem;
+    }
+
+    #artigosConteudo {
+        display: grid;
+        grid-template-columns: 1.5fr 2fr;
+        gap: 25px 20px;
+        margin: 20px 0px 0px;
+        padding: 0;
+    }
+
+    #artigosConteudo p {
+        font-weight: 300;
+        font-size: 0.9rem;
+    }
+    
+    #artigosConteudo article {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    #artigosConteudo p, h2 {
+        margin: 0px
+    }
+
+    h2 {
+        font-size: 1.9rem;
+    }
+
+    .inscreverContainer {
+        height: 250px;
+        gap: 15px;
+    }
+
+    .inscreverContainer h3 {
+        font-size: 1.8rem;
+    }
+
+    .inscreverContainer p {
+        font-size: 1rem;
+        font-weight: 300;
+    }
+
+    .inscreverContainer button {
+        height: 40px;
+        font-size: 0.8rem;
+    }
+
+    .footerLista {
+        display: grid;
+        grid-template-columns: min-content min-content min-content min-content;
+        gap: 40px;
+    }
+
+    .footerLista ul {
+        font-size: 0.8rem;
+    }
+
+    .brandingFooter p {
+        font-size: 0.9rem;
+        text-align: justify;
+    }
+
+    .direitosReservados p {
+        font-size: 1rem;
+    }
+
+    footer {
+        margin-top: 60px;
+        padding: 30px 0px 20px;
+        height: 100%;
+        width: 100%;
+    }
+}
+
+@media (min-width: 360px) and (max-width: 598px) {
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #EEEEEE;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    margin: 25px 0px 0px;
+    display: flex;
+}
+
+.navegacao {
+    display: flex;
+    padding: 0;
+    margin: 0 auto;
+    width: 90%;
+}
+
+.logo {
+    display: none;
+}
+
+.logo img {
+    display: none;
+}
+
+.navegacao nav {
+    display: flex;
+    width: 100%;
+}
+
+.navegacao ul {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+ul li {
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    margin: 20px auto;
+    gap: 40px 20px;
+    width: 90%;
+    height: fit-content;
+}
+
+.conteudo img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 40px;
+}
+
+.conteudo article {
+    gap: 20px;
+    padding: 0px;
+    margin: 0px auto;
+}
+
+article button {
+    border-radius: 40px;
+    margin: 0 auto;
+    width: 150px;
+    height: 35px;
+    border: none;
+    background-color: #0E333D;
+    color: white;
+    cursor: pointer;
+}
+
+#botao {
+    width: 80%;
+    margin: 0 auto;
+    background-image: linear-gradient(to right, #FFFFFF, #6F7E83);
+    border-radius: 40px;
+}
+
+.conteudo article p, h1 {
+    padding: 0px;
+    margin: 0px auto;
+}
+
+.conteudo h1 {
+    text-align: center;
+    font-weight: 500;
+    font-size: 35px;
+}
+
+.textoGradiente {
+    background-image: linear-gradient(to bottom, #0E333D, #195E70);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.conteudo p {
+    text-align: center;
+    font-weight: 400;
+    width: 90%;
+}
+
+.teste {
+    width: 100%;
+}
+
+#casa2 {
+    height: 350px;
+    object-fit: cover;
+    object-position: bottom;
+    border-radius: 40px;
+}
+
+.artigos {
+    width: 90%;
+    margin: 30px auto;
+}
+
+#artigosConteudo {
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: 1fr 2fr;
+    gap: 10px 10px;
+    margin: 0;
+    padding: 0;
+}
+
+#artigosConteudo article h2 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#artigosConteudo img {
+    width: 100%;
+    border-radius: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+#artigosConteudo p {
+    text-align: center;
+    width: 90%;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+h2 {
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+#tituloArtigos {
+    text-align: center;
+    font-size: 2rem;
+}
+
+.inscreverContainer {
+    display: flex;
+    padding: 0;
+    flex-direction: column;
+    border-radius: 40px;
+    gap: 15px;
+    justify-content: center;
+    background-image: linear-gradient(to bottom, #0E333D, #195E70);
+    width: 90%;
+    height: 180px;
+    text-align: center;
+    margin: auto;
+}
+
+.inscreverContainer h3 {
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+.inscreverContainer p {
+    font-weight: 300;
+    font-size: 0.8rem;
+}
+
+.inscreverContainer p, h3{
+    margin: 0;
+    color: white;
+    padding: 0;
+    width: 80%;
+    align-self: center;
+}
+
+.inscreverContainer button {
+    width: 30%;
+    height: 30px;
+    font-size: 0.6rem;
+    border: none;
+    font-weight: 500;
+    border-radius: 40px;
+    align-self: center;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #18596B;
+    margin-top: 25px;
+    padding: 5px 0px 20px;
+    height: 100%;
+    width: 100%;
+}
+
+.footerGeral {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: 0px auto 20px;
+    border-bottom: 1px white solid;
+}
+
+.footerGeral img {
+    display: none;
+}
+
+.footerNavegacao nav{
+    margin: 0;
+    padding: 0;
+}
+
+.footerLista {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    text-align: center;
+}
+
+.footerLista ul {
+    display: flex;
+    color: white;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 12px;
+    margin: 15px 0;
+    padding: 0;
+}
+
+.footerLista li:first-child {
+    font-weight: 800;
+}
+
+.footerLista li {
+    font-weight: 300;
+}
+
+li {
+    list-style: none;  
+}
+
+.brandingFooter {
+    width: 100%;
+}
+
+.brandingFooter p {
+    color: white;
+    font-weight: 300;
+    text-align: center;
+    letter-spacing: 0px;
+    font-size: 1rem;
+}
+
+.direitosReservados {
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    font-weight: 600;
+    color: white;
+    padding: 0;
+}
+
+.direitosReservados p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+}   
+
+@media (min-width: 599px) and (max-width: 899px) {
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #EEEEEE;
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    margin: 25px 0px 0px;
+    display: flex;
+}
+
+.navegacao {
+    display: flex;
+    padding: 0;
+    margin: 0 auto;
+    width: 80%;
+}
+
+.logo {
+    display: none;
+}
+
+.logo img {
+    display: none;
+}
+
+.navegacao nav {
+    display: flex;
+    width: 100%;
+}
+
+.navegacao ul {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+ul li {
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+}
+
+.conteudo {
+    display: flex;
+    flex-direction: column;
+    margin: 40px auto;
+    gap: 40px 20px;
+    width: 80%;
+    height: fit-content;
+}
+
+.conteudo img {
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 40px;
+}
+
+.conteudo article {
+    gap: 20px;
+    padding: 0px;
+    margin: 0px auto;
+}
+
+article button {
+    border-radius: 40px;
+    margin: 0 auto;
+    width: 150px;
+    height: 50px;
+    font-size: 1.2rem;
+    border: none;
+    background-color: #0E333D;
+    color: white;
+    cursor: pointer;
+}
+
+#botao {
+    width: 80%;
+    margin: 0 auto;
+    background-image: linear-gradient(to right, #FFFFFF, #6F7E83);
+    border-radius: 40px;
+}
+
+.conteudo article p, h1 {
+    padding: 0px;
+    margin: 0px auto;
+}
+
+.conteudo h1 {
+    text-align: center;
+    font-weight: 500;
+    font-size: 3rem;
+}
+
+.textoGradiente {
+    background-image: linear-gradient(to bottom, #0E333D, #195E70);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.conteudo p {
+    text-align: center;
+    font-weight: 400;
+    font-size: 1.6rem;
+    width: 80%;
+}
+
+.teste {
+    width: 100%;
+}
+
+#casa2 {
+    height: 600px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 40px;
+}
+
+.artigos {
+    width: 80%;
+    margin: 30px auto;
+}
+
+#artigosConteudo {
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px 10px;
+    margin: 0;
+    padding: 0;
+}
+
+#artigosConteudo img {
+    width: 100%;
+    border-radius: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+#artigosConteudo p {
+    text-align: center;
+    width: 90%;
+    font-size: 1.5rem;
+    margin: 0 auto;
+    font-weight: 300;
+}
+
+h2 {
+    font-size: 2.2rem;
+    text-align: center;
+}
+
+#tituloArtigos {
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.inscreverContainer {
+    display: flex;
+    padding: 0;
+    flex-direction: column;
+    border-radius: 40px;
+    gap: 15px;
+    justify-content: center;
+    background-image: linear-gradient(to bottom, #0E333D, #195E70);
+    width: 80%;
+    height: 220px;
+    text-align: center;
+    margin: auto;
+}
+
+.inscreverContainer h3 {
+    font-weight: 700;
+    font-size: 1.8rem;
+}
+
+.inscreverContainer p {
+    font-weight: 300;
+    font-size: 1.2rem;
+}
+
+.inscreverContainer p, h3{
+    margin: 0;
+    color: white;
+    padding: 0;
+    width: 80%;
+    align-self: center;
+}
+
+.inscreverContainer button {
+    width: 30%;
+    height: 40px;
+    font-size: 0.8rem;
+    border: none;
+    font-weight: 500;
+    border-radius: 40px;
+    align-self: center;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #18596B;
+    margin-top: 40px;
+    padding: 5px 0px 20px;
+    height: 100%;
+    width: 100%;
+}
+
+.footerGeral {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: 0px auto 20px;
+    border-bottom: 1px white solid;
+}
+
+.footerGeral img {
+    display: none;
+}
+
+.footerNavegacao nav{
+    margin: 0;
+    padding: 0;
+}
+
+.footerLista {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 15px;
+    text-align: center;
+}
+
+.footerLista ul {
+    display: flex;
+    color: white;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 1.1rem;
+    margin: 15px 0;
+    padding: 0;
+}
+
+.footerLista li:first-child {
+    font-weight: 800;
+}
+
+.footerLista li {
+    font-weight: 300;
+}
+
+li {
+    list-style: none;  
+}
+
+.brandingFooter {
+    width: 100%;
+}
+
+.brandingFooter p {
+    color: white;
+    font-weight: 300;
+    text-align: center;
+    letter-spacing: 0px;
+    font-size: 1.3rem;
+}
+
+.direitosReservados {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    font-weight: 600;
+    color: white;
+    padding: 0;
+}
+
+.direitosReservados p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+}   
